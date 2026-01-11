@@ -1,0 +1,7 @@
+{
+  "name": "Basti: The Food Street",
+  "description": "A vibrant dining destination in Bahria Town Rawalpindi offering Pakistani classics, BBQ, fusion dishes, desserts, and special Ramadan buffets.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
